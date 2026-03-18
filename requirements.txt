@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-dotenv
+requests
+pydantic
+httpx
+prometheus-client
+transformers
+torch
+accelerate
